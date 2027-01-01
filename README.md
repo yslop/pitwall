@@ -53,6 +53,8 @@ Beim ersten Start öffnet sich der **Einrichtungs-Dialog** im Browser (nur lokal
 Zielrollen, Orte, Arbeitsmodell, Wochenbudget und deine KI-Anbindung mit Verbindungstest. Danach öffnest du
 `01_cockpit.html`.
 
+[Ollama oder einen lokalen OpenAI-kompatiblen Server einrichten](docs/lokale-modelle.md)
+
 Lieber im Terminal? `python3 setup/xlrte_setup.py --cli`
 
 ### Mit Beispieldaten ausprobieren
