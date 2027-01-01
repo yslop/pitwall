@@ -5,6 +5,7 @@ Alle wichtigen Änderungen an Pitwall. Format nach [Keep a Changelog](https://ke
 
 ## [0.2.0] – unveröffentlicht
 ### Neu
+- [Anleitung für lokale Modelle](docs/lokale-modelle.md) mit Bildern auf Deutsch und Englisch.
 - **Entscheidungsmatrix** im Gesprächs-Cockpit: Ampel pro Kriterium, Empfehlung Go / Prüfen / Stopp, gemessen an deinem
   Maßstab (Ziel, Gehaltsband, Rahmen). Kriterien aus der Einrichtung oder pro Stelle von deiner KI geschärft
   (`Prep_Inhalt.json` → `entscheidung`). Gesicherte Matrizen erscheinen im Cockpit neben dem Verfahren.

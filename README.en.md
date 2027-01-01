@@ -51,6 +51,8 @@ cd pitwall
 The **setup dialogue** opens in your browser on first start (local only, 127.0.0.1). Then open `01_cockpit.html`.
 "Start with sample data" loads the fictional person **Alex Muster** with 40 processes and a few memory logs.
 
+[Set up Ollama or a local OpenAI-compatible server](docs/local-models.en.md)
+
 ## Privacy: governance by design
 
 Everything personal is excluded by `.gitignore`; keys live only in `.env`; "local only" blocks remote AI providers in
